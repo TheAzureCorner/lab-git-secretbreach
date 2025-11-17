@@ -1,0 +1,25 @@
+# Credentials
+*.key
+*.pem
+*.pfx
+.env
+.env.*
+!.env.example
+secrets.yml
+*_credentials.json
+
+# Cloud configs
+.azure/
+.aws/
+.gcloud/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+
+# IDE
+.vscode/
+.idea/
