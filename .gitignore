@@ -1,25 +1,41 @@
-# Credentials
-*.key
-*.pem
-*.pfx
+# Secrets - this lab is about not committing them
 .env
 .env.*
 !.env.example
+*.pfx
 secrets.yml
 *_credentials.json
+replacements.txt
 
-# Cloud configs
-.azure/
-.aws/
-.gcloud/
-
-# Terraform
+# Terraform (commit .terraform.lock.hcl - it pins provider checksums)
+.terraform/
 *.tfstate
 *.tfstate.*
-.terraform/
 *.tfvars
-!*.tfvars.example
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+tfplan
+*.tfplan
 
-# IDE
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# Keys
+*.pem
+*.key
+
+# Logs (includes crash.log)
+*.log
